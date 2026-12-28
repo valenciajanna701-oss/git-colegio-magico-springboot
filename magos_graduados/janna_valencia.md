@@ -12,5 +12,5 @@ Responde a las siguientes preguntas como parte de tu evaluación final. Guarda u
     Entender qué hacía cada capa y cómo se conectaban. También me falló una prueba porque el orden de las validaciones en el Manager importaba
 
 4.  **¿Qué aprendiste sobre la creación de APIs REST y el uso de Jakarta en esta academia?**
-   Entender qué hacía cada capa y cómo se conectaban. También me falló una prueba porque el orden de las validaciones en el Manager importaba   
+    Que con anotaciones como @Path, @POST, @GET y @QueryParam se definen las rutas y lo que hace cada una. También que se responde con 201 cuando algo se crea y con 400 cuando los datos no cumplen las reglas. 
 
